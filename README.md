@@ -1,8 +1,8 @@
 # Monte Carlo tree search on a single grid
 
-[Java driver](fast-mapf/src/main/PrimaMain.java) · [Inputs](fast-mapf/input/testcase/) · [22-instance benchmark](https://github.com/moreda-a/prima2019) · [Pathfinding projects](https://github.com/moreda-a/fmapf#related-repositories)
+[Java driver](fast-mapf/src/main/PrimaMain.java) · [Inputs](fast-mapf/input/testcase/) · [22-instance benchmark](https://github.com/moreda-a/cooperative-task-assignment) · [Pathfinding projects](https://github.com/moreda-a/multi-agent-pathfinding#related-repositories)
 
-This version runs a single grid with a choice of six scoring models. Use it to trace how the planner selects moves and updates agent positions. For a batch of named paper instances, use [prima2019](https://github.com/moreda-a/prima2019#instance-index).
+This version runs a single grid with a choice of six scoring models. Use it to trace how the planner selects moves and updates agent positions. For a batch of named paper instances, use [the cooperative task assignment benchmark](https://github.com/moreda-a/cooperative-task-assignment#instance-index).
 
 ## Run the default example
 
