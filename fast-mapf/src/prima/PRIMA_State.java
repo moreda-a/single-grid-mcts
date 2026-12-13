@@ -411,7 +411,7 @@ public class PRIMA_State extends State {
 		// int v = (int) (stt % childNumber());
 		int ans = 0;
 		PRIMA_Action nextAct = null;
-		PrimaMain.shitTimer[13] += System.currentTimeMillis() - stt;
+		PrimaMain.phaseTimer[13] += System.currentTimeMillis() - stt;
 		stt = System.currentTimeMillis();
 		if (table[lastMove[nextColor].first][lastMove[nextColor].second] < 0)
 			nextAct = new PRIMA_Action(lastMove[nextColor].second, lastMove[nextColor].first, nextColor, true);
@@ -431,12 +431,12 @@ public class PRIMA_State extends State {
 						}
 					}
 				}
-		PrimaMain.shitTimer[11] += System.currentTimeMillis() - stt;
+		PrimaMain.phaseTimer[11] += System.currentTimeMillis() - stt;
 		stt = System.currentTimeMillis();
 		if (nextAct != null && (table[nextAct.y][nextAct.x] == 0 || table[nextAct.y][nextAct.x] == -1 || nextAct.stay))
 			updateDown(nextAct);
 
-		PrimaMain.shitTimer[12] += System.currentTimeMillis() - stt;
+		PrimaMain.phaseTimer[12] += System.currentTimeMillis() - stt;
 		stt = System.currentTimeMillis();
 		// state = state.getRandomChild();
 	}
